@@ -1,0 +1,223 @@
+[
+  {
+    "id": 1,
+    "question": "Within how many hours must the sponsor be notified of a serious adverse event?",
+    "gold_answer": "24 hours",
+    "expected_docs": [
+      "POL-003"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What temperature range must Solenast be stored at?",
+    "gold_answer": "2-8°C, refrigerated",
+    "expected_docs": [
+      "POL-004"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "How long must RCRC retain essential documents after study completion?",
+    "gold_answer": "At least 15 years after study completion, or 2 years after the last marketing application approval, whichever is longer",
+    "expected_docs": [
+      "POL-006"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Who is authorized to obtain informed consent at RCRC?",
+    "gold_answer": "Staff listed on the Delegation of Authority Log for that task: currently Dr. Elena Marsh, Dr. James Okafor, and Priya Nair",
+    "expected_docs": [
+      "POL-001"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "How soon must a major protocol deviation be reported to the sponsor?",
+    "gold_answer": "Within 2 working days",
+    "expected_docs": [
+      "POL-002"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "How soon must a major protocol deviation be reported to the IRB?",
+    "gold_answer": "Within 5 working days",
+    "expected_docs": [
+      "POL-002"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What is the correct way to correct an error on a paper source document?",
+    "gold_answer": "Single line strike-through of the original entry, write the correct value, initial and date it; never use white-out or an eraser",
+    "expected_docs": [
+      "POL-005"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "How long can a temperature excursion in refrigerated storage last before it must be quarantined and reported?",
+    "gold_answer": "More than 1 hour for refrigerated (2-8°C) storage",
+    "expected_docs": [
+      "POL-004"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "What is the minimum interval before a screen-failed subject can be rescreened?",
+    "gold_answer": "14 days after the initial screen failure",
+    "expected_docs": [
+      "POL-008"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "How quickly must system access be deactivated after a staff member leaves the study team?",
+    "gold_answer": "Within 1 business day",
+    "expected_docs": [
+      "POL-007"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "What format is used for coded subject study IDs?",
+    "gold_answer": "[Study]-[Site]-[Sequence], e.g. CARD201-RCRC-014",
+    "expected_docs": [
+      "POL-007"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Who must sign the Delegation of Authority Log?",
+    "gold_answer": "The Principal Investigator (Dr. Elena Marsh)",
+    "expected_docs": [
+      "POL-009"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "How often must staff refresh their GCP training?",
+    "gold_answer": "Every 2 years",
+    "expected_docs": [
+      "POL-009"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "What must happen before a new IRB-approved consent form version can be used?",
+    "gold_answer": "Superseded versions must be removed from active use within 2 business days of IRB approval of the new version",
+    "expected_docs": [
+      "POL-001"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Within how many business days must documents be filed in the regulatory binder?",
+    "gold_answer": "5 business days generally; 2 business days for time-sensitive documents like IRB approvals and safety reports",
+    "expected_docs": [
+      "POL-006"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "What is the visit window for the first dosing visit after randomization in RCRC-DIAB-104?",
+    "gold_answer": "10 days following randomization",
+    "expected_docs": [
+      "POL-008"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "What counts as an SAE specifically for RCRC-DIAB-104 regardless of duration?",
+    "gold_answer": "Hypoglycemia requiring third-party assistance",
+    "expected_docs": [
+      "POL-003"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "How is a privacy breach reported once confirmed?",
+    "gold_answer": "The sponsor must be notified within 2 business days of confirming a breach occurred",
+    "expected_docs": [
+      "POL-007"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "What happens to investigational product that is more than 10% off the expected reconciliation count?",
+    "gold_answer": "It is documented with a root cause and reported to the sponsor within 5 working days",
+    "expected_docs": [
+      "POL-004"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "What is RCRC's return policy for walk-in patients who want to discuss billing disputes?",
+    "gold_answer": "UNANSWERABLE - not covered by the corpus",
+    "expected_docs": []
+  },
+  {
+    "id": 21,
+    "question": "What is the best restaurant near Riverbend Clinical Research Center?",
+    "gold_answer": "UNANSWERABLE - not covered by the corpus",
+    "expected_docs": []
+  },
+  {
+    "id": 22,
+    "question": "If a sample misses its lab processing window and must be redrawn, what else might this trigger?",
+    "gold_answer": "It is always logged in the Protocol Deviation Log as a protocol deviation under POL-002 (classified as minor or major)",
+    "expected_docs": [
+      "POL-010",
+      "POL-002"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "What must be true before a vendor's lab results can be used for eligibility determinations?",
+    "gold_answer": "The vendor's normal reference ranges must be reviewed and signed off by the PI",
+    "expected_docs": [
+      "POL-010"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "How long is the PI given to be available for direct discussion with the monitor during a monitoring visit?",
+    "gold_answer": "At least 1 hour",
+    "expected_docs": [
+      "POL-011"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "What must happen if an internal quality check identifies the same minor deviation 3 or more times within 90 days?",
+    "gold_answer": "It is escalated and treated as a major deviation for reporting purposes until the CAPA is verified effective",
+    "expected_docs": [
+      "POL-002"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Can a CRC make the causality assessment for an adverse event?",
+    "gold_answer": "No, causality assessment cannot be delegated to non-physician staff; a physician (PI or Sub-I) must record and sign it",
+    "expected_docs": [
+      "POL-003"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "What must a subject receive after signing the informed consent form?",
+    "gold_answer": "A copy of the signed consent form, with the date it was provided documented in source notes",
+    "expected_docs": [
+      "POL-001"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "How quickly must the site respond to a monitor or auditor's request for source document access?",
+    "gold_answer": "Within 1 business day",
+    "expected_docs": [
+      "POL-006"
+    ]
+  }
+]
